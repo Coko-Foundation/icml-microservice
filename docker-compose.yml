@@ -1,5 +1,3 @@
-version: '2'
-
 services:
   server:
     depends_on:
@@ -21,7 +19,7 @@ services:
       - POSTGRES_PORT=${POSTGRES_PORT:-5432}
       - NODE_ENV=development
     entrypoint:
-       [
+      [
         'sh',
         'scripts/wait-for-it',
         'db:5432',

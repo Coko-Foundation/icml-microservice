@@ -22,8 +22,10 @@ const fileFilter = (req, file, cb) => {
     req.fileValidationError = 'Only HTML files are allowed!'
     return cb(null, false)
   }
+
   return cb(null, true)
 }
+
 const uploadHandler = multer({ storage, fileFilter }).single('html')
 
 module.exports = { uploadHandler }

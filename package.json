@@ -4,21 +4,16 @@
   "description": "Service that converts an HTML file into ICML",
   "main": "server/index.js",
   "scripts": {
-    "cz": "node_modules/.bin/git-cz",
-    "migrate": "pubsweet migrate",
-    "server": "pubsweet start:server",
-    "release": "standard-version",
-    "create:client": "createServiceClient",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "cz": "./node_modules/.bin/lint-staged && node_modules/.bin/git-cz",
+    "create:client": "createServiceClient"
   },
   "repository": {
     "type": "git",
     "url": "https://gitlab.coko.foundation/cokoapps/icml"
   },
   "keywords": [
-    "pubsweet",
-    "pubsweet-server",
-    "coko"
+    "coko",
+    "icml"
   ],
   "author": "Alexandros Georgantas",
   "license": "MIT",
@@ -34,7 +29,8 @@
     "winston": "2"
   },
   "devDependencies": {
-    "@coko/lint": "^0.0.2",
+    "@coko/lint": "^2.1.0",
+    "jest": "^29.7.0",
     "nodemon": "^2.0.6",
     "standard-version": "^7.1.0"
   },

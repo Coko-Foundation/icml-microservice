@@ -6,13 +6,16 @@ const { exec } = require('child_process')
 
 const { uploadHandler } = require('./helpers')
 
+/* eslint-disable-next-line consistent-return */
 const conversionHandler = async (req, res) => {
   if (req.fileValidationError) {
     return res.status(400).json({ msg: req.fileValidationError })
   }
+
   if (!req.file) {
     return res.status(400).json({ msg: 'HTML file is not included' })
   }
+
   const { path: filePath } = req.file
   const filename = path.basename(filePath)
   const deconstructedFilename = filename.split('.')
@@ -27,6 +30,7 @@ const conversionHandler = async (req, res) => {
     logger.info(`removing file ${outputFile}`)
     await fs.remove(outputFile)
   })
+
   try {
     await new Promise((resolve, reject) => {
       exec(
@@ -35,6 +39,7 @@ const conversionHandler = async (req, res) => {
           if (error) {
             return reject(error)
           }
+
           return resolve(stdout || stderr)
         },
       )
@@ -43,6 +48,7 @@ const conversionHandler = async (req, res) => {
     if (!fs.existsSync(outputFile)) {
       return res.status(500).json({ msg: 'Error, file was not created' })
     }
+
     res.writeHead(200, {
       'Content-Type': 'application/octet-stream',
       'Content-Disposition': `attachment; filename=${name}.icml`,
