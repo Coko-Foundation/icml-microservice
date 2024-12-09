@@ -4,7 +4,7 @@
   "description": "Service that converts an HTML file into ICML",
   "main": "server/index.js",
   "scripts": {
-    "cz": "git-cz",
+    "cz": "node_modules/.bin/git-cz",
     "migrate": "pubsweet migrate",
     "server": "pubsweet start:server",
     "release": "standard-version",
@@ -35,17 +35,13 @@
   },
   "devDependencies": {
     "@coko/lint": "^0.0.2",
-    "standard-version": "^7.1.0",
-    "nodemon": "^2.0.6"
+    "nodemon": "^2.0.6",
+    "standard-version": "^7.1.0"
   },
   "config": {
     "commitizen": {
       "path": "cz-customizable"
     }
   },
-  "husky": {
-    "hooks": {
-      "commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
-    }
-  }
+  "packageManager": "yarn@4.5.3"
 }
