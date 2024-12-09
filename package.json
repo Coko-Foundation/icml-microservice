@@ -21,18 +21,14 @@
     "access": "public"
   },
   "dependencies": {
-    "@coko/server": "^3.8.1",
-    "@coko/service-auth": "^1.2.0",
-    "config": "^3.3.2",
+    "@coko/server": "^4.2.0",
+    "@coko/service-auth": "^2.0.2",
     "fs-extra": "^9.0.1",
-    "multer": "^1.4.2",
-    "winston": "2"
+    "multer": "^1.4.2"
   },
   "devDependencies": {
     "@coko/lint": "^2.1.0",
-    "jest": "^29.7.0",
-    "nodemon": "^2.0.6",
-    "standard-version": "^7.1.0"
+    "jest": "^29.7.0"
   },
   "config": {
     "commitizen": {

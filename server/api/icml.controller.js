@@ -1,4 +1,4 @@
-const { logger } = require('@coko/server')
+const { logger, tempFolderPath } = require('@coko/server')
 const fs = require('fs-extra')
 const path = require('path')
 const { authenticate } = require('@coko/service-auth')
@@ -20,12 +20,13 @@ const conversionHandler = async (req, res) => {
   const filename = path.basename(filePath)
   const deconstructedFilename = filename.split('.')
   const name = deconstructedFilename[0]
-  const outputFile = `temp/${name}.icml`
+  const outputFile = `${tempFolderPath}/${name}.icml`
 
   req.on('error', async err => {
     logger.error(err.message)
     return fs.remove(outputFile)
   })
+
   res.on('finish', async () => {
     logger.info(`removing file ${outputFile}`)
     await fs.remove(outputFile)
