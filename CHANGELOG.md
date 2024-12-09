@@ -1,3 +1,15 @@
+# [2.0.0](https://gitlab.coko.foundation/cokoapps/icml/compare/v1.2.2...v2.0.0) (2024-12-09)
+
+
+### chore
+
+* upgrade to coko server v4 ([a39f84d](https://gitlab.coko.foundation/cokoapps/icml/commit/a39f84d4c96795bfc75edbb711240ca65e618153))
+
+
+### BREAKING CHANGES
+
+* environment variables: renamed PUBSWEET_SECRET to SECRET, dropped SERVER_PROTOCOL and SERVER_HOST
+
 # Changelog
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
