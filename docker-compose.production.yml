@@ -17,6 +17,8 @@ services:
       - POSTGRES_DB=${POSTGRES_DB:-icml_dev_db}
       - POSTGRES_USER=${POSTGRES_USER:-icml_user_dev}
       - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-secretpassword}
+      - POSTGRES_ALLOW_SELF_SIGNED_CERTIFICATES=${POSTGRES_ALLOW_SELF_SIGNED_CERTIFICATES}
+      - POSTGRES_CA_CERT=${POSTGRES_CA_CERT}
 
   db:
     image: postgres:16-alpine

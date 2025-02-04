@@ -21,8 +21,8 @@
     "access": "public"
   },
   "dependencies": {
-    "@coko/server": "^4.2.0",
-    "@coko/service-auth": "^2.0.2",
+    "@coko/server": "^4.3.0",
+    "@coko/service-auth": "^2.0.3",
     "fs-extra": "^9.0.1",
     "multer": "^1.4.2"
   },
