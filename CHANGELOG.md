@@ -1,3 +1,10 @@
+## [2.0.2](https://gitlab.coko.foundation/cokoapps/icml/compare/v2.0.1...v2.0.2) (2025-02-04)
+
+
+### Bug Fixes
+
+* fix postgres ssl connections ([8c7bd77](https://gitlab.coko.foundation/cokoapps/icml/commit/8c7bd770873d0db2374c88c6044f8a9d52089f9c))
+
 ## [2.0.1](https://gitlab.coko.foundation/cokoapps/icml/compare/v2.0.0...v2.0.1) (2024-12-13)
 
 
