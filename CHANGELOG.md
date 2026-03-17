@@ -1,3 +1,10 @@
+## [2.0.3](https://github.com/Coko-Foundation/icml-microservice/compare/v2.0.2...v2.0.3) (2026-03-17)
+
+
+### Bug Fixes
+
+* add github ci pipeline ([ed7e72c](https://github.com/Coko-Foundation/icml-microservice/commit/ed7e72ca198cbe14f5de9284d33dccd1263ec3e9))
+
 ## [2.0.2](https://gitlab.coko.foundation/cokoapps/icml/compare/v2.0.1...v2.0.2) (2025-02-04)
 
 
